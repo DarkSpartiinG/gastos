@@ -542,5 +542,11 @@ function iniciar(cfg) {
 
 // ---------- Service worker ----------
 if ("serviceWorker" in navigator) {
+  // Si había una versión anterior instalada, recarga una vez al llegar la nueva
+  const teniaVersion = !!navigator.serviceWorker.controller;
+  let recargado = false;
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (teniaVersion && !recargado) { recargado = true; location.reload(); }
+  });
   window.addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(console.error));
 }

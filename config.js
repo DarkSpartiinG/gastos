@@ -1,16 +1,10 @@
-// Configuración de Firebase.
-// Reemplaza null por el objeto firebaseConfig que te da la consola de Firebase, por ejemplo:
-//
-// export const firebaseConfig = {
-//   apiKey: "AIza...",
-//   authDomain: "mis-gastos-xxxx.firebaseapp.com",
-//   projectId: "mis-gastos-xxxx",
-//   storageBucket: "mis-gastos-xxxx.firebasestorage.app",
-//   messagingSenderId: "1234567890",
-//   appId: "1:1234567890:web:abcdef"
-// };
-//
-// (Estos datos no son secretos: la seguridad la dan las reglas de Firestore.)
-// Si lo dejas en null, la app te pedirá pegar la configuración en pantalla.
-
-export const firebaseConfig = null;
+// Configuración de Firebase del proyecto "mis-gastos".
+// Estos datos no son secretos: la seguridad la dan las reglas de Firestore.
+export const firebaseConfig = {
+  apiKey: "AIzaSyCoys6_YAxsXAPePvw15_u3JuQVygHqEzs",
+  authDomain: "mis-gastos-4faa7.firebaseapp.com",
+  projectId: "mis-gastos-4faa7",
+  storageBucket: "mis-gastos-4faa7.firebasestorage.app",
+  messagingSenderId: "170169334274",
+  appId: "1:170169334274:web:a983927689fc6e66c8051b"
+};

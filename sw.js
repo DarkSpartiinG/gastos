@@ -1,6 +1,6 @@
 // Service worker: guarda la app en el celular para que abra sin internet.
 // Sube el número de versión cada vez que cambies archivos de la app.
-const VERSION = "gastos-v1";
+const VERSION = "gastos-v2";
 const FB = "https://www.gstatic.com/firebasejs/10.14.1/";
 const ARCHIVOS = [
   "./",
